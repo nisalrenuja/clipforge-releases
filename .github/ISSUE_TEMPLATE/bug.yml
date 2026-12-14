@@ -1,0 +1,46 @@
+name: Bug report
+description: Something in Clipforge doesn't work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying Clipforge! Issues here are public, so please don't paste private details, and don't upload videos you don't want others to see.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were doing, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: |
+        1. Open a project
+        2. Click ...
+        3. See ...
+  - type: input
+    id: version
+    attributes:
+      label: Clipforge version
+      description: Settings → About
+      placeholder: "0.2.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Computer
+      options:
+        - Windows 11
+        - Windows 10
+        - Mac (Apple Silicon)
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag screenshots in here. Error messages help a lot.

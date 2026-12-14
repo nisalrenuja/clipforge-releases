@@ -1,0 +1,11 @@
+name: Idea or request
+description: Something you'd like Clipforge to do
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Clipforge to do?
+      description: And what kind of videos you'd use it for.
+    validations:
+      required: true

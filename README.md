@@ -43,7 +43,9 @@ Clipforge only installs updates signed with the key built into the app, so a cha
 
 ## Feedback and bugs
 
-Found a bug or have an idea? Please comment on the launch post or send the author a message. Include what you were doing, your Windows or macOS version, and a screenshot if you can.
+Found a bug or have an idea? **[Open an issue](../../issues/new/choose)** and pick *Bug report* or *Idea or request*. Include your Clipforge version (Settings → About), your Windows or macOS version, and a screenshot if you can.
+
+Issues are public, so please leave out private details and videos you don't want others to see.
 
 ---
 
